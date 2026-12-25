@@ -1,3 +1,6 @@
+import avatarCat from '@/src/assets/images/avatar_cat_1798180413043.jpg';
+import avatarOtter from '@/src/assets/images/avatar_otter_1798180412549.jpg';
+import avatarOwl from '@/src/assets/images/avatar_owl_1798180413506.jpg';
 import type {
   AnimalProfile,
   AvatarKey,
@@ -9,17 +12,17 @@ import type {
 
 export const AVATAR_ASSETS: Record<AvatarKey, { src: string; alt: string; insetCrop?: boolean }> = {
   otter: {
-    src: '/src/assets/images/avatar_otter_1798180412549.jpg',
+    src: avatarOtter,
     alt: '匿名小海獺頭像',
     insetCrop: true,
   },
   cat: {
-    src: '/src/assets/images/avatar_cat_1798180413043.jpg',
+    src: avatarCat,
     alt: '捧星小貓頭像',
     insetCrop: false,
   },
   owl: {
-    src: '/src/assets/images/avatar_owl_1798180413506.jpg',
+    src: avatarOwl,
     alt: '夜航貓頭鷹頭像',
     insetCrop: true,
   },
