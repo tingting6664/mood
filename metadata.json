@@ -1,0 +1,6 @@
+{
+  "name": "島嶼相談所",
+  "description": "在這座島上，你並不孤單。提供匿名樹洞、心情動態板與解憂急救包的溫柔情緒棲息地。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

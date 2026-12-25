@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #d4c870;
+  --color-light-primary: #433871;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #5b508a;
+  --color-light-on-primary-container: #d3c8ff;
+  --color-light-secondary: #8e485e;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #ffa8c1;
+  --color-light-on-secondary-container: #7c394f;
+  --color-light-tertiary: #685f11;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #b8ad58;
+  --color-light-on-tertiary-container: #474000;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-error-container: #ffdad6;
+  --color-light-on-error-container: #93000a;
+  --color-light-background: #fdf7ff;
+  --color-light-on-background: #1d192a;
+  --color-light-surface: #fdf7ff;
+  --color-light-surface-dim: #ded6ee;
+  --color-light-surface-bright: #fdf7ff;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f7f1ff;
+  --color-light-surface-container: #f2ebff;
+  --color-light-surface-container-high: #ece5fc;
+  --color-light-surface-container-highest: #e6dff7;
+  --color-light-on-surface: #1d192a;
+  --color-light-surface-variant: #e6e0ed;
+  --color-light-on-surface-variant: #48454f;
+  --color-light-outline: #797580;
+  --color-light-outline-variant: #c9c4d0;
+  --color-light-inverse-surface: #322e40;
+  --color-light-inverse-on-surface: #f5eeff;
+  --color-light-inverse-primary: #cbbeff;
+
+  --font-display: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-headline: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-title: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-body: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-label: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer base {
+  html {
+    background-color: #fdf7ff;
+    color: #1d192a;
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+@keyframes woodfishFloatUp {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(0.95);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -36px) scale(1.05);
+  }
+}
+
+@keyframes stardustDissolve {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+    filter: blur(4px);
+  }
+}
+
+@keyframes softEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.woodfish-float-text {
+  animation: woodfishFloatUp 0.85s ease-out forwards;
+}
+
+.stardust-burn {
+  animation: stardustDissolve 0.55s cubic-bezier(0.3, 0, 1, 1) forwards;
+}
+
+.soft-enter {
+  animation: softEnter 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hide scrollbars cleanly for horizontal chip scrollers on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .woodfish-float-text,
+  .stardust-burn,
+  .soft-enter {
+    animation: none !important;
+    transition: none !important;
+  }
+}

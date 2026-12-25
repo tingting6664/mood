@@ -1,0 +1,686 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>匿名樹洞 — 島嶼相談所</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="31eab30136a07bbd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D4C870',
+        'light-primary': '#433871',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5B508A',
+        'light-on-primary-container': '#D3C8FF',
+        'light-secondary': '#8E485E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFA8C1',
+        'light-on-secondary-container': '#7C394F',
+        'light-tertiary': '#685F11',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B8AD58',
+        'light-on-tertiary-container': '#474000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF7FF',
+        'light-on-background': '#1D192A',
+        'light-surface': '#FDF7FF',
+        'light-surface-dim': '#DED6EE',
+        'light-surface-bright': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F1FF',
+        'light-surface-container': '#F2EBFF',
+        'light-surface-container-high': '#ECE5FC',
+        'light-surface-container-highest': '#E6DFF7',
+        'light-on-surface': '#1D192A',
+        'light-surface-variant': '#E6E0ED',
+        'light-on-surface-variant': '#48454F',
+        'light-outline': '#797580',
+        'light-outline-variant': '#C9C4D0',
+        'light-inverse-surface': '#322E40',
+        'light-inverse-on-surface': '#F5EEFF',
+        'light-inverse-primary': '#CBBEFF',
+        'dark-primary': '#CBBEFF',
+        'dark-on-primary': '#32275F',
+        'dark-primary-container': '#5B508A',
+        'dark-on-primary-container': '#D3C8FF',
+        'dark-secondary': '#FFB1C6',
+        'dark-on-secondary': '#561B30',
+        'dark-secondary-container': '#723147',
+        'dark-on-secondary-container': '#F29CB5',
+        'dark-tertiary': '#D4C870',
+        'dark-on-tertiary': '#363100',
+        'dark-tertiary-container': '#B8AD58',
+        'dark-on-tertiary-container': '#474000',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141121',
+        'dark-on-background': '#E6DFF7',
+        'dark-surface': '#141121',
+        'dark-surface-dim': '#141121',
+        'dark-surface-bright': '#3B3749',
+        'dark-surface-container-lowest': '#0F0C1C',
+        'dark-surface-container-low': '#1D192A',
+        'dark-surface-container': '#211D2E',
+        'dark-surface-container-high': '#2B2839',
+        'dark-surface-container-highest': '#363244',
+        'dark-on-surface': '#E6DFF7',
+        'dark-surface-variant': '#48454F',
+        'dark-on-surface-variant': '#C9C4D0',
+        'dark-outline': '#938F9A',
+        'dark-outline-variant': '#48454F',
+        'dark-inverse-surface': '#E6DFF7',
+        'dark-inverse-on-surface': '#322E40',
+        'dark-inverse-primary': '#615691',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans TC"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col">
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/40 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">nights_stay</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">島嶼相談所</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">在這座島上，你並不孤單</span>
+        </div>
+      </div>
+      <!-- COMPONENT: button-icon -->
+      <a href="../mood-board/MoodBoard.html#search" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="前往心情動態板搜尋心事" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-95">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Intro Prompt -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">寫下你的心事吧⋯</h1>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">在這裡，你的敏感不是錯。選擇保留或燒掉，讓情緒有個出口。</p>
+      </section>
+
+      <!-- Topic Selection Chips -->
+      <section aria-label="選擇情緒標籤" class="flex flex-wrap items-center gap-gutter-sm">
+        <!-- COMPONENT: chip-filter -->
+        <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" class="tree-tag inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span data-design-text-token="label-md">#分組焦慮</span>
+        </button>
+        <!-- COMPONENT: chip-action -->
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="tree-tag inline-flex items-center justify-center rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-lg py-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span data-design-text-token="label-md">#訊息已讀</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="tree-tag inline-flex items-center justify-center rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-lg py-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span data-design-text-token="label-md">#社交疲勞</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="tree-tag inline-flex items-center justify-center rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-lg py-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span data-design-text-token="label-md">#其他</span>
+        </button>
+      </section>
+
+      <!-- Venting Card -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-xl bg-light-surface-container-lowest p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCV748JWrtVNxE22xXJARlh3QTMd0X2ivZIlKsjlxcCJ8cem_KwRhObxT-CjZowrNF3X_p_X4ZEze2550xG8QdLd5AdaZxlZgE73bWBX-4e9DDdxP54a0ZZRYOeev7MnIQngQujzuAeJY9yOqmFrdlaLSnAy7dgIcSXcfeUEf4K6PIyqKoB5Lnm0z8jjfrrJjCeilgZ1yclV8mqFfCZy6N9odgnKTTOQAv9fG4t_-rDGxG0eg" alt="匿名頭像" class="w-8 h-8 rounded-full object-cover" data-stitch-original-src="e7bc4cd66351d8ce===../../images/avatar_cat.jpg">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">給樹洞的悄悄話</h3>
+          </div>
+          <span id="char-counter" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">21 / 500</span>
+        </header>
+
+        <textarea id="vent-input" rows="6" maxlength="500" aria-label="輸入你想傾訴的心事" placeholder="不想被看見也沒關係，在這裡把委屈或焦慮都倒出來吧⋯" class="w-full rounded-md bg-light-surface-container-low border-0 p-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary resize-none">今天又要自由分組了⋯ 好焦慮，真的好累⋯</textarea>
+
+        <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+          <button id="voice-btn" type="button" onclick="toggleVoiceRecording()" aria-pressed="false" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span id="voice-icon" class="material-symbols-outlined text-body-lg" aria-hidden="true">mic</span>
+            <span id="voice-label" data-design-text-token="label-md">語音傾訴</span>
+          </button>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">全程完全匿名・不公開帳號</span>
+        </footer>
+      </article>
+
+      <!-- Interaction Depth Toggle (from user's choice) -->
+      <section class="rounded-lg bg-light-surface-container-low p-gutter-lg border border-light-outline-variant/30 flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">開啟溫柔匿名回應</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">關閉時僅接收「我也是」暖心拍拍，不開放文字留言</span>
+        </div>
+        <button id="reply-toggle" type="button" role="switch" aria-checked="true" aria-label="開啟溫柔匿名回應" onclick="toggleGentleReply(this)" class="relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full bg-light-primary p-gutter-xs transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="pointer-events-none inline-block h-5 w-5 translate-x-5 rounded-full bg-light-on-primary shadow-sm transition-transform duration-state-change"></span>
+        </button>
+      </section>
+
+      <!-- Feedback Banner (hidden until action) -->
+      <div id="action-feedback" class="hidden rounded-lg bg-light-secondary-container text-light-on-secondary-container p-gutter-md flex items-center justify-between gap-gutter-sm" role="status">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">auto_awesome</span>
+          <span id="feedback-text" class="font-label text-label-lg text-pretty" data-design-text-token="label-lg"></span>
+        </div>
+        <a id="go-moodboard-btn" href="../mood-board/MoodBoard.html" class="hidden shrink-0 inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
+          <span>去動態板看看</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <!-- Bottom Release Actions -->
+      <section class="flex flex-col gap-gutter-md pt-gutter-xs">
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="triggerRelease(&#39;draft&#39;)" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface px-gutter-md py-gutter-md font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-95">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">bookmark</span>
+            <span data-design-text-token="label-md">存草稿</span>
+          </button>
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="triggerRelease(&#39;burn&#39;)" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface px-gutter-md py-gutter-md font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-95">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">local_fire_department</span>
+            <span data-design-text-token="label-md">寫完即燒</span>
+          </button>
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="triggerRelease(&#39;future&#39;)" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface px-gutter-md py-gutter-md font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-95">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-md">寄給未來</span>
+          </button>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="triggerRelease(&#39;post&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          <span data-design-text-token="label-lg">投進匿名樹洞</span>
+        </button>
+      </section>
+
+      <!-- Draft Box -->
+      <section id="draft-box-section" aria-label="我的草稿匣" class="w-full rounded-xl bg-light-surface-container-low p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+        <button id="drafts-toggle-btn" type="button" aria-expanded="false" aria-controls="drafts-list-wrap" onclick="toggleDraftBox()" class="w-full flex items-center justify-between gap-gutter-sm text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">bookmark</span>
+            <div class="flex flex-col min-w-0">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">我的草稿匣</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">暫存未寫完的心事・僅保存在本機</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <span id="drafts-count" class="rounded-full bg-light-surface-container-lowest text-light-primary px-gutter-md py-gutter-xs font-label text-label-sm tabular-nums" data-design-text-token="label-sm">0 則</span>
+            <span id="drafts-chevron" class="material-symbols-outlined text-title-lg text-light-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+          </div>
+        </button>
+
+        <div id="drafts-list-wrap" class="hidden flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/20">
+          <div id="drafts-list" class="flex flex-col gap-gutter-sm"></div>
+          <p id="drafts-empty" class="font-body text-body-sm text-light-on-surface-variant text-center py-gutter-md" data-design-text-token="body-sm">草稿匣目前是空的，想先存起來的心事會放在這裡。</p>
+        </div>
+      </section>
+
+      <!-- Private Mailbox (Future Letters) -->
+      <section id="private-mailbox-section" aria-label="我的私密信箱（寄給未來）" class="w-full rounded-xl bg-light-surface-container-lowest p-gutter-lg shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+        <button id="mailbox-toggle-btn" type="button" aria-expanded="false" aria-controls="mailbox-list-wrap" onclick="togglePrivateMailbox()" class="w-full flex items-center justify-between gap-gutter-sm text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">lock</span>
+            <div class="flex flex-col min-w-0">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">我的私密信箱（寄給未來）</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">僅自己可見・不會出現在心情動態板</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <span id="mailbox-count" class="rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-sm tabular-nums" data-design-text-token="label-sm">0 封</span>
+            <span id="mailbox-chevron" class="material-symbols-outlined text-title-lg text-light-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+          </div>
+        </button>
+
+        <div id="mailbox-list-wrap" class="hidden flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/20">
+          <div id="mailbox-list" class="flex flex-col gap-gutter-sm"></div>
+          <p id="mailbox-empty" class="font-body text-body-sm text-light-on-surface-variant text-center py-gutter-md" data-design-text-token="body-sm">目前還沒有封存的私密信件，寫給未來的自己吧。</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要導覽" class="sticky bottom-0 z-20 mt-auto bg-light-surface-container-lowest border-t border-light-outline-variant/40 px-gutter-lg py-gutter-sm grid grid-cols-3 gap-gutter-sm">
+      <a href="../mood-board/MoodBoard.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">forum</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">心情動態</span>
+      </a>
+      <a href="../anonymous-tree-hole/AnonymousTreeHole.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-lg bg-light-surface-container text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">edit_note</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">匿名樹洞</span>
+      </a>
+      <a href="../first-aid-kit/FirstAidKit.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">spa</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">解憂急救包</span>
+      </a>
+    </nav>
+  </div>
+
+  <script data-stitch-original-script="3845193d1978c1c9===../../images/avatar_otter.jpg|||e7bc4cd66351d8ce===../../images/avatar_cat.jpg|||00f1b0f5af284444===../../images/avatar_owl.jpg|||3845193d1978c1c9===../../images/avatar_otter.jpg|||e7bc4cd66351d8ce===../../images/avatar_cat.jpg">
+    const textarea = document.getElementById('vent-input');
+    const counter = document.getElementById('char-counter');
+    let ventText = textarea.value;
+    let isRecording = false;
+    let recordTimer = null;
+    let recordSeconds = 0;
+
+    function syncVentState(nextValue) {
+      ventText = nextValue;
+      if (textarea.value !== nextValue) {
+        textarea.value = nextValue;
+      }
+      counter.textContent = `${ventText.length} / 500`;
+    }
+
+    try {
+      const savedDraft = localStorage.getItem('island_whisper_draft');
+      if (savedDraft) {
+        syncVentState(savedDraft);
+      } else {
+        syncVentState(textarea.value);
+      }
+    } catch (e) {
+      syncVentState(textarea.value);
+    }
+
+    textarea.addEventListener('input', () => {
+      syncVentState(textarea.value);
+    });
+
+    document.querySelectorAll('.tree-tag').forEach((tag) => {
+      tag.addEventListener('click', () => {
+        document.querySelectorAll('.tree-tag').forEach((t) => {
+          t.setAttribute('aria-pressed', 'false');
+          t.classList.remove('bg-light-primary', 'text-light-on-primary');
+          t.classList.add('bg-light-surface-container', 'text-light-on-surface-variant');
+        });
+        tag.setAttribute('aria-pressed', 'true');
+        tag.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant');
+        tag.classList.add('bg-light-primary', 'text-light-on-primary');
+      });
+    });
+
+    function toggleVoiceRecording() {
+      const btn = document.getElementById('voice-btn');
+      const icon = document.getElementById('voice-icon');
+      const label = document.getElementById('voice-label');
+      isRecording = !isRecording;
+      btn.setAttribute('aria-pressed', String(isRecording));
+      if (isRecording) {
+        recordSeconds = 0;
+        btn.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant');
+        btn.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container');
+        icon.textContent = 'stop_circle';
+        label.textContent = '聆聽中 00:00';
+        recordTimer = setInterval(() => {
+          recordSeconds += 1;
+          const sec = String(recordSeconds).padStart(2, '0');
+          label.textContent = `聆聽中 00:${sec}`;
+        }, 1000);
+      } else {
+        clearInterval(recordTimer);
+        btn.classList.remove('bg-light-secondary-container', 'text-light-on-secondary-container');
+        btn.classList.add('bg-light-surface-container', 'text-light-on-surface-variant');
+        icon.textContent = 'mic';
+        label.textContent = '語音傾訴';
+        const snippet = '（語音轉錄：其實我只是希望有人能聽我說說話。）';
+        const nextText = ventText.trim() ? `${ventText.trim()}\n${snippet}` : snippet;
+        syncVentState(nextText);
+      }
+    }
+
+    function toggleGentleReply(btn) {
+      const checked = btn.getAttribute('aria-checked') === 'true';
+      const knob = btn.querySelector('span');
+      if (checked) {
+        btn.setAttribute('aria-checked', 'false');
+        btn.classList.remove('bg-light-primary');
+        btn.classList.add('bg-light-outline-variant');
+        knob.classList.remove('translate-x-5');
+        knob.classList.add('translate-x-0');
+      } else {
+        btn.setAttribute('aria-checked', 'true');
+        btn.classList.remove('bg-light-outline-variant');
+        btn.classList.add('bg-light-primary');
+        knob.classList.remove('translate-x-0');
+        knob.classList.add('translate-x-5');
+      }
+    }
+
+    const ANIMAL_PROFILES = [
+      { author: '匿名小海獺', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrAOQf_1B-iEX7VfB5SpVeLlQc8pHlq45R_aljH1Mmbcjxh_zXjFLyqR20DC5vG1EYECIwqd_0cfwU6hPZPg2YYQmZW8YGsMQmMXjYzQefi8TVEICbqtMh3RFKZmEXjdHWX-3em-r3WYzDUVRORpjH1423zTVY4dvp2a90gYpBgGSXqAlI7LFA5TVELQhMRLmz-mHzsdPHa9o9JRkWbbLdoCdJsy5FdZ6qSoG0P0VMRy1eXtFa_lLQ' },
+      { author: '捧星小貓', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrCV748JWrtVNxE22xXJARlh3QTMd0X2ivZIlKsjlxcCJ8cem_KwRhObxT-CjZowrNF3X_p_X4ZEze2550xG8QdLd5AdaZxlZgE73bWBX-4e9DDdxP54a0ZZRYOeev7MnIQngQujzuAeJY9yOqmFrdlaLSnAy7dgIcSXcfeUEf4K6PIyqKoB5Lnm0z8jjfrrJjCeilgZ1yclV8mqFfCZy6N9odgnKTTOQAv9fG4t_-rDGxG0eg' },
+      { author: '夜航貓頭鷹', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrDSkTtXgQ1ZDdHC6STpnsn6wDJQvxdLmhXtfyN1S4zwzli7oo6QdT9cnhAnzFhoWbtQVYuePGZBN1DflbgV9dm726r6xlrqY_vTiHkr2PBJZN7xneeDCVPNl0RrCRS1legKZATlqy-Q9u5jh8PdzclJ5XOWSHopa1L8VrilE6qQsXNaVmLX_vhsDdPusD_do4PTP22Rc2FficXJio_CLYA6fu5raj2LjEPFMBxsUlk-XsTv7Q' },
+      { author: '發呆小企鵝', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrAOQf_1B-iEX7VfB5SpVeLlQc8pHlq45R_aljH1Mmbcjxh_zXjFLyqR20DC5vG1EYECIwqd_0cfwU6hPZPg2YYQmZW8YGsMQmMXjYzQefi8TVEICbqtMh3RFKZmEXjdHWX-3em-r3WYzDUVRORpjH1423zTVY4dvp2a90gYpBgGSXqAlI7LFA5TVELQhMRLmz-mHzsdPHa9o9JRkWbbLdoCdJsy5FdZ6qSoG0P0VMRy1eXtFa_lLQ' },
+      { author: '軟綿綿雲朵羊', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrCV748JWrtVNxE22xXJARlh3QTMd0X2ivZIlKsjlxcCJ8cem_KwRhObxT-CjZowrNF3X_p_X4ZEze2550xG8QdLd5AdaZxlZgE73bWBX-4e9DDdxP54a0ZZRYOeev7MnIQngQujzuAeJY9yOqmFrdlaLSnAy7dgIcSXcfeUEf4K6PIyqKoB5Lnm0z8jjfrrJjCeilgZ1yclV8mqFfCZy6N9odgnKTTOQAv9fG4t_-rDGxG0eg' }
+    ];
+
+    function formatNowTime() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      const hh = String(now.getHours()).padStart(2, '0');
+      const mm = String(now.getMinutes()).padStart(2, '0');
+      return `${y}/${m}/${d} ${hh}:${mm}`;
+    }
+
+    function getFutureLetters() {
+      try {
+        const list = JSON.parse(localStorage.getItem('futureLetters') || '[]');
+        return Array.isArray(list) ? list : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function renderFutureLetters() {
+      const letters = getFutureLetters();
+      const countEl = document.getElementById('mailbox-count');
+      const listEl = document.getElementById('mailbox-list');
+      const emptyEl = document.getElementById('mailbox-empty');
+      if (countEl) countEl.textContent = `${letters.length} 封`;
+      if (!listEl || !emptyEl) return;
+
+      listEl.innerHTML = '';
+      if (letters.length === 0) {
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      letters.forEach((letter) => {
+        const card = document.createElement('article');
+        card.className = 'rounded-lg bg-light-surface-container-low p-gutter-md border border-light-outline-variant/30 flex flex-col gap-gutter-xs';
+        card.innerHTML = `
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">lock</span>
+              <span>#${letter.topic || '其他'}</span>
+            </span>
+            <time class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm"></time>
+          </header>
+          <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm"></p>
+        `;
+        card.querySelector('time').textContent = letter.createdAt || '';
+        card.querySelector('p').textContent = letter.text || '';
+        listEl.appendChild(card);
+      });
+    }
+
+    function togglePrivateMailbox(forceExpand) {
+      const btn = document.getElementById('mailbox-toggle-btn');
+      const wrap = document.getElementById('mailbox-list-wrap');
+      const chevron = document.getElementById('mailbox-chevron');
+      if (!btn || !wrap || !chevron) return;
+
+      const shouldExpand = typeof forceExpand === 'boolean' ? forceExpand : wrap.classList.contains('hidden');
+      wrap.classList.toggle('hidden', !shouldExpand);
+      btn.setAttribute('aria-expanded', String(shouldExpand));
+      chevron.style.transform = shouldExpand ? 'rotate(180deg)' : 'rotate(0deg)';
+    }
+
+    function getDrafts() {
+      try {
+        const list = JSON.parse(localStorage.getItem('moodDrafts') || '[]');
+        return Array.isArray(list) ? list : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveDrafts(list) {
+      try {
+        localStorage.setItem('moodDrafts', JSON.stringify(list));
+      } catch (e) {}
+    }
+
+    function selectTreeTagByTopic(topic) {
+      const targetText = `#${topic}`;
+      let matched = false;
+      document.querySelectorAll('.tree-tag').forEach((tag) => {
+        const isMatch = tag.textContent.trim() === targetText;
+        if (isMatch) matched = true;
+        tag.setAttribute('aria-pressed', String(isMatch));
+        tag.classList.toggle('bg-light-primary', isMatch);
+        tag.classList.toggle('text-light-on-primary', isMatch);
+        tag.classList.toggle('bg-light-surface-container', !isMatch);
+        tag.classList.toggle('text-light-on-surface-variant', !isMatch);
+      });
+      if (!matched) {
+        const fallback = document.querySelector('.tree-tag');
+        if (fallback) fallback.click();
+      }
+    }
+
+    function renderDrafts() {
+      const drafts = getDrafts();
+      const countEl = document.getElementById('drafts-count');
+      const listEl = document.getElementById('drafts-list');
+      const emptyEl = document.getElementById('drafts-empty');
+      if (countEl) countEl.textContent = `${drafts.length} 則`;
+      if (!listEl || !emptyEl) return;
+
+      listEl.innerHTML = '';
+      if (drafts.length === 0) {
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      drafts.forEach((draft) => {
+        const card = document.createElement('article');
+        card.className = 'rounded-lg bg-light-surface-container-lowest p-gutter-md border border-light-outline-variant/30 flex flex-col gap-gutter-sm';
+        card.innerHTML = `
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">bookmark</span>
+              <span>#${draft.topic || '其他'}</span>
+            </span>
+            <time class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm"></time>
+          </header>
+          <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm"></p>
+          <footer class="flex items-center justify-end gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant/20">
+            <button type="button" class="draft-continue-btn inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">繼續編輯</button>
+            <button type="button" class="draft-delete-btn inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-sm hover:bg-light-surface-container-high transition-colors duration-state-change">刪除</button>
+          </footer>
+        `;
+        card.querySelector('time').textContent = draft.createdAt || '';
+        card.querySelector('p').textContent = draft.text || '';
+        card.querySelector('.draft-continue-btn').addEventListener('click', () => continueDraft(draft.id));
+        card.querySelector('.draft-delete-btn').addEventListener('click', () => deleteDraft(draft.id));
+        listEl.appendChild(card);
+      });
+    }
+
+    function continueDraft(draftId) {
+      const drafts = getDrafts();
+      const target = drafts.find((d) => String(d.id) === String(draftId));
+      if (!target) return;
+      syncVentState(target.text || '');
+      if (target.topic) selectTreeTagByTopic(target.topic);
+      const remaining = drafts.filter((d) => String(d.id) !== String(draftId));
+      saveDrafts(remaining);
+      renderDrafts();
+      textarea.focus();
+    }
+
+    function deleteDraft(draftId) {
+      const drafts = getDrafts();
+      const remaining = drafts.filter((d) => String(d.id) !== String(draftId));
+      saveDrafts(remaining);
+      renderDrafts();
+    }
+
+    function toggleDraftBox(forceExpand) {
+      const btn = document.getElementById('drafts-toggle-btn');
+      const wrap = document.getElementById('drafts-list-wrap');
+      const chevron = document.getElementById('drafts-chevron');
+      if (!btn || !wrap || !chevron) return;
+
+      const shouldExpand = typeof forceExpand === 'boolean' ? forceExpand : wrap.classList.contains('hidden');
+      wrap.classList.toggle('hidden', !shouldExpand);
+      btn.setAttribute('aria-expanded', String(shouldExpand));
+      chevron.style.transform = shouldExpand ? 'rotate(180deg)' : 'rotate(0deg)';
+    }
+
+    renderDrafts();
+    renderFutureLetters();
+
+    function triggerRelease(mode) {
+      const box = document.getElementById('action-feedback');
+      const text = document.getElementById('feedback-text');
+      const goBtn = document.getElementById('go-moodboard-btn');
+      const content = textarea.value.trim();
+
+      if (!content) {
+        if (mode === 'post' || mode === 'future' || mode === 'draft') {
+          return;
+        }
+        if (goBtn) goBtn.classList.add('hidden');
+        text.textContent = '先寫下幾句心事，我們再一起處理這份情緒吧。';
+        box.classList.remove('hidden');
+        return;
+      }
+
+      if (isRecording) {
+        toggleVoiceRecording();
+      }
+
+      const activeTag = document.querySelector('.tree-tag[aria-pressed="true"]')?.textContent.trim().replace('#', '') || '其他';
+      if (goBtn) goBtn.classList.add('hidden');
+
+      if (mode === 'draft') {
+        const draft = {
+          id: Date.now(),
+          topic: activeTag,
+          text: content,
+          createdAt: formatNowTime()
+        };
+        const drafts = getDrafts();
+        drafts.unshift(draft);
+        saveDrafts(drafts);
+        text.textContent = '已暫存到草稿匣，準備好再繼續寫。';
+        syncVentState('');
+        renderDrafts();
+        toggleDraftBox(true);
+      } else if (mode === 'burn') {
+        try { localStorage.removeItem('island_whisper_draft'); } catch (e) {}
+        text.textContent = '心事已化作星塵隨風散去，不留任何痕跡。';
+        syncVentState('');
+      } else if (mode === 'future') {
+        const letter = {
+          id: Date.now(),
+          topic: activeTag,
+          text: content,
+          createdAt: formatNowTime()
+        };
+        try {
+          const letters = getFutureLetters();
+          letters.unshift(letter);
+          localStorage.setItem('futureLetters', JSON.stringify(letters));
+          localStorage.removeItem('island_whisper_draft');
+        } catch (e) {}
+        text.textContent = '已封存進你的私密時光膠囊，只有你自己看得到。';
+        syncVentState('');
+        renderFutureLetters();
+        togglePrivateMailbox(true);
+      } else {
+        const allowReply = document.getElementById('reply-toggle').getAttribute('aria-checked') === 'true';
+        const profile = ANIMAL_PROFILES[Math.floor(Math.random() * ANIMAL_PROFILES.length)];
+        const newPost = {
+          id: Date.now(),
+          topic: activeTag,
+          text: content,
+          allowReply,
+          author: profile.author,
+          avatar: profile.avatar,
+          time: '剛剛',
+          createdAt: formatNowTime(),
+          minutes: 0,
+          likes: 1,
+          liked: false,
+          replies: []
+        };
+        try {
+          const existing = JSON.parse(localStorage.getItem('moodPosts') || '[]');
+          const list = Array.isArray(existing) ? existing : [];
+          list.unshift(newPost);
+          localStorage.setItem('moodPosts', JSON.stringify(list));
+          localStorage.removeItem('island_whisper_draft');
+        } catch (e) {}
+        text.textContent = '已安心投進樹洞，島友們會溫柔接住你的情緒。';
+        if (goBtn) goBtn.classList.remove('hidden');
+        syncVentState('');
+      }
+      box.classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>
